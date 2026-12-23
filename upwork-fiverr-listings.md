@@ -1,11 +1,11 @@
 # Upwork and Fiverr listings
 
-Copy each block into the matching field. The starting prices come from your 2026 rate card. The higher packages, delivery times (except the 2-day watershed map) and revisions are suggestions, so change them if they don't suit you.
+Copy each block into the matching field. The Fiverr prices are launch prices, close to other sellers of the same service and lower than your rate card, to win first reviews. Raise them after a few good reviews.
 
 ## Before you publish
 
 - **No contact details.** Neither site allows a phone number, email or WhatsApp in listings or images. Don't upload the `BassinPro_Rates` / `BassinPro_Tarifs` cards or `offre_gratuite.jpg`: they show them.
-- **Safe to upload:** `fiverr_g1.jpg` to `fiverr_g4.jpg`, `boudjemaa_flood.jpg` and `BassinPro_QGIS_watershed_video.mp4`.
+- **Safe to upload:** `fiverr_g1.jpg` to `fiverr_g3.jpg`, `gig_aep_1.jpg` to `gig_aep_3.jpg`, `gig_sewer_1.jpg` to `gig_sewer_3.jpg`, `boudjemaa_flood.jpg` and `BassinPro_QGIS_watershed_video.mp4`.
 - **Software licences.** Your Baba Hassen report says your Civil 3D licence is educational and not for commercial use, so these listings leave Civil 3D out. Add WaterGEMS/WaterCAD, SewerGEMS or InfoWorks ICM only if you have a commercial licence.
 - **Your title.** The texts say "final-year hydraulic engineering student at ENSH", as on your Upwork profile. Change this once you graduate.
 
@@ -60,7 +60,7 @@ Civil Engineering, CAD, Structural Engineering, Hydraulic Engineering, Hydrology
 
 ## Project Catalog
 
-Reuse the four Fiverr services below (description, packages and image) with these titles.
+Reuse your Fiverr services (description, packages and image) with these titles. Water supply and sewer images: `gig_aep_1.jpg`, `gig_sewer_1.jpg`.
 
 ```
 You will get a watershed delineation and GIS map of your site in QGIS
@@ -97,193 +97,161 @@ A similar example is in my portfolio: [flood hazard map, Oued Boudjemaa].
 
 # FIVERR
 
-## Profile
+Your profile `bassinpro` already has 3 live gigs: watershed map ($25), HEC-HMS ($40) and HEC-RAS ($60). Keep them. Below are the 2 missing gigs and the profile update.
 
-**Description**
-```
-I am a final-year hydraulic engineering student at ENSH, the national hydraulics school in Algiers. I make watershed maps, design flood studies, HEC-RAS flood models, and water supply and sewer network models. You receive the source files, clear maps and a report that states the data and assumptions. I work in English, French and Arabic. Send me your location and I will tell you what is possible.
-```
+Post the water supply gig first. If Fiverr says you have reached your gig limit, don't delete anything: the water supply gig already mentions sewer design, and you can sell it as a custom offer.
 
-## Gig 1: Watershed map
-
-Image: `fiverr_g1.jpg` · Video: `BassinPro_QGIS_watershed_video.mp4`
+## Profile update
 
 **Title**
 ```
-I will delineate your watershed and make a GIS map in QGIS
-```
-**Tags**
-```
-watershed, qgis, gis mapping, hydrology, catchment area
+Hydraulic engineering student: water, sewer and flood studies
 ```
 **Description**
 ```
-Send me your outlet point or project location, and I will send back your watershed boundary, stream network and a print-ready map.
-
-What you get:
-- Watershed boundary, area and perimeter
-- Stream network and main channel
-- Morphometric parameters: slope, elevation, Gravelius index, drainage density
-- Print-ready PDF map
-- Shapefiles for QGIS, ArcGIS or AutoCAD
-
-I use free global elevation data (about 30 m resolution), or your own survey or DEM if you have one. The global data suits most natural basins. For very small or flat urban sites, please message me first so I can check it is precise enough.
-
-I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
-
-Please send:
-1. The coordinates of the outlet, or a map with the point marked
-2. The coordinate system you want
-3. The map language
+Hydraulic engineering student at ENSH (Algeria, graduating 2027) and founder of BassinPro. I help engineering firms and consultants with water supply networks in EPANET, sewer and storm drainage in SWMM, watershed maps in QGIS, design floods in HEC-HMS and flood modeling in HEC-RAS. I have field internships in water supply and sanitation. You get clean maps, model files and a clear calculation note, in English, French or Arabic.
 ```
-
-| | Basic | Standard | Premium |
-|---|---|---|---|
-| Price | $25 | $50 | $90 |
-| Name | Watershed map | Map + parameters | Full basin analysis |
-| Includes | 1 basin: boundary, area, streams, PDF map | Basic + shapefiles and morphometric parameters | Up to 3 basins or sub-basins, slope and elevation maps, short report, QGIS project |
-| Delivery | 2 days | 3 days | 5 days |
-| Revisions | 1 | 2 | 3 |
-
-## Gig 2: Design flood study
-
-Image: `fiverr_g2.jpg`
-
-**Title**
-```
-I will do a hydrological study and design floods in HEC HMS
-```
-**Tags**
-```
-hydrology, hec hms, flood study, rainfall runoff, hydrograph
-```
-**Description**
-```
-I will calculate the design floods for your river, culvert, bridge or dam site, with a HEC-HMS model you can open and check.
-
-What you get:
-- Watershed delineation and parameters
-- Design rainfall from your data or IDF curves
-- Rainfall-runoff model in HEC-HMS
-- Peak flows and hydrographs for each return period
-- Technical report with data, method and assumptions
-- All model files
-
-The result depends on the rainfall data. If you have station records or local IDF curves, please send them. If not, message me before ordering and I will check what is available for your area.
-
-This work supports studies and preliminary design. It does not include a licensed engineer's stamp.
-
-I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
-
-Please send:
-1. The outlet coordinates
-2. The return periods you need
-3. Any rainfall or flow data you have
-```
-
-| | Basic | Standard | Premium |
-|---|---|---|---|
-| Price | $150 | $250 | $400 |
-| Name | Peak flows | Full flood study | Multi-basin study |
-| Includes | 1 basin, 1 return period, HEC-HMS model, short summary | 1 basin, up to 4 return periods, hydrographs, full report | Up to 5 sub-basins with routing, up to 6 return periods, full report |
-| Delivery | 5 days | 7 days | 12 days |
-| Revisions | 1 | 2 | 3 |
-
-## Gig 3: Flood modeling
-
-Image: `fiverr_g3.jpg` · Second image: `boudjemaa_flood.jpg`
-
-**Title**
-```
-I will build your 1d or 2d HEC RAS flood model and flood maps
-```
-**Tags**
-```
-hec ras, flood modeling, flood map, hydraulics, river engineering
-```
-**Description**
-```
-I will model your river in HEC-RAS and show where the water goes, how deep it gets and how fast it flows.
-
-What you get:
-- 1D or 2D HEC-RAS model
-- Water levels, depths and velocities
-- Flood extent and hazard maps
-- Before and after comparison of planned works (Premium)
-- All model files
-
-You need to provide the design flow. If you don't have it, I can calculate it as an extra: see my hydrology gig.
-
-The terrain data sets the precision. A survey or LiDAR gives results you can design from. Free 30 m elevation data only gives a first overview, and I will say so clearly in the report.
-
-This work does not include a licensed engineer's stamp.
-
-I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
-
-Please send:
-1. The river reach on a map
-2. The design flows
-3. Your survey, DEM or cross sections
-4. Drawings of any bridges or culverts
-```
-
-| | Basic | Standard | Premium |
-|---|---|---|---|
-| Price | $250 | $400 | $650 |
-| Name | Simple reach | Flood maps | Before and after works |
-| Includes | Up to 2 km, 1 flow, levels and extent map | Up to 5 km, up to 3 flows, depth, velocity and hazard maps, report | Standard + 1 works scenario, before/after maps, up to 2 structures |
-| Delivery | 7 days | 10 days | 15 days |
-| Revisions | 1 | 2 | 3 |
-
-## Gig 4: Water supply and sewer networks
-
-Image: `fiverr_g4.jpg`
-
-**Title**
-```
-I will design your water supply or sewer network in EPANET or SWMM
-```
-**Tags**
-```
-epanet, swmm, water supply, sewer design, hydraulics
-```
-**Description**
-```
-I will size your water supply or sewer network and check it by simulation, so you know the pressures, velocities and pipe diameters before you build.
-
-What you get for water supply (EPANET):
-- Demand calculation and pipe sizing
-- Pressures and velocities at peak and low demand
-- Fire flow check (Premium)
-
-What you get for sewers and storm drainage (SWMM):
-- Wastewater and stormwater flows
-- Pipe sizing and self-cleaning check
-- Design storm simulation (Premium)
-
-You also receive the model files, result tables and a network map.
-
-See the sample in my images: an academic study of a town with 72.8 km of water pipes.
-
-This work supports preliminary design. It does not include a licensed engineer's stamp.
-
-I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
-
-Please send:
-1. The site plan (DWG, DXF or PDF)
-2. Ground levels or a survey
-3. Population or number of homes
-4. Local design standards to follow
-```
-
-| | Basic | Standard | Premium |
-|---|---|---|---|
-| Price | $300 | $500 | $850 |
-| Name | Small network | Medium network | Large network |
-| Includes | 1 network (water or sewer), up to 2 km, model and tables | 1 network, up to 6 km, model, map and report | 1 network, up to 15 km, fire flow or design storm check, full report |
-| Delivery | 7 days | 12 days | 18 days |
-| Revisions | 1 | 2 | 3 |
+**Languages:** French is set to "Conversational". If yours is better, raise it: many water supply and sewer clients in Africa work in French.
 
 ---
 
-River training and wadi works (from $500 on your rate card) have no gig here: that work varies too much for fixed packages. Quote it as a custom offer when a client asks.
+## New gig A: water supply (AEP)
+
+**Images, in this order:** `gig_aep_1.jpg`, `gig_aep_2.jpg`, `gig_aep_3.jpg`
+
+**Category:** search for "engineering" and choose the closest to civil or hydraulic engineering, as for your HEC-RAS gig.
+
+**Title**
+```
+I will design your water supply network in EPANET with report
+```
+**Tags**
+```
+epanet, water supply, water distribution, pipe sizing, hydraulics
+```
+**Description**
+```
+Need a drinking water network sized and checked before you build or submit your project?
+
+I am a hydraulic engineering student at ENSH (Algeria) and I design water supply networks in EPANET, from the demand calculation to the final report.
+
+What I deliver:
+- Water demand and peak flows
+- Pipe diameters for every section
+- Pressures and velocities at peak and low demand
+- Tank sizing, 24-hour simulation and fire flow (Premium)
+- Network map and result tables in Excel
+- EPANET model and a clear calculation note
+
+Example of my work: an academic study of a full town near Algiers, with 72.8 km of pipes, two pressure zones and a fire flow check. See my images.
+
+Good to know: this is preliminary design and does not include a licensed engineer's stamp.
+
+I also design sewer and storm drainage networks: ask me for a combined offer.
+
+Fast replies in English, French or Arabic. Message me with your site plan and number of homes, and I will tell you which package fits.
+```
+
+| | Basic | Standard | Premium |
+|---|---|---|---|
+| Price | $45 | $110 | $240 |
+| Name | Small network | Full network | Complete AEP study |
+| Description | Up to 1 km: pipe sizing, pressures, velocities, EPANET model and result table | Up to 5 km: demand, sizing, peak and low demand checks, map, model and note | Up to 12 km: tanks, 24-hour simulation, fire flow, map, profiles and full report |
+| Delivery | 3 days | 6 days | 12 days |
+| Revisions | 1 | 2 | 3 |
+
+**Extras:** extra 1 km +$15 · Longitudinal profile +$20 · Report in French or Arabic +$0 (free)
+
+**Questions to ask the buyer (Requirements)**
+```
+1. Please send the site plan (DWG, DXF, PDF or a map link).
+2. Do you have ground levels or a survey? If not, I will use free global elevation data (about 30 m resolution).
+3. How many people, homes or plots will be served?
+4. Where is the water source or connection point, and what pressure is available?
+5. Which design standard should I follow, and in which language do you want the report?
+```
+
+**FAQ**
+```
+Q: I have no survey. Can you still do it?
+A: Yes, for a preliminary study. I use free global elevation data, accurate to a few meters, and state this in the report. Final design needs a survey.
+
+Q: Can you check a network that is already designed?
+A: Yes. Send me the plan or the EPANET file and I will check pressures and velocities and suggest changes.
+
+Q: Do you help with university assignments?
+A: I don't do graded work for students. I can explain EPANET and the method on an example.
+```
+
+---
+
+## New gig B: sewer and storm drainage (assainissement)
+
+**Images, in this order:** `gig_sewer_1.jpg`, `gig_sewer_2.jpg`, `gig_sewer_3.jpg`
+
+**Title**
+```
+I will design your sewer or storm drainage network in SWMM
+```
+**Tags**
+```
+sewer design, storm drainage, swmm, stormwater, wastewater
+```
+**Description**
+```
+Need a sewer or storm drainage network that drains by gravity, cleans itself and does not flood?
+
+I am a hydraulic engineering student at ENSH (Algeria) and I design separate and combined sewer networks, then test them in SWMM.
+
+What I deliver:
+- Wastewater flows and storm flows (rational method)
+- Pipe diameters, slopes and depths
+- Velocity and self-cleaning checks
+- Longitudinal profiles (Standard and Premium)
+- Design storm simulation in SWMM, with the pipes at risk of flooding (Premium)
+- Network map, Excel tables and a clear calculation note
+
+Example of my work: an academic study of a full town near Algiers, with 76.9 km of sewers, storm overflows and an interceptor, tested against a 10-year storm. See my images.
+
+Good to know: this is preliminary design and does not include a licensed engineer's stamp.
+
+I also design water supply networks: ask me for a combined offer.
+
+Fast replies in English, French or Arabic. Message me with your site plan and outlet point, and I will tell you which package fits.
+```
+
+| | Basic | Standard | Premium |
+|---|---|---|---|
+| Price | $45 | $120 | $260 |
+| Name | Small network | Full network | Complete sewer study |
+| Description | Up to 1 km, sewer or storm: flows, diameters, slopes, velocity check, Excel table | Up to 5 km: flows, sizing, depths, self-cleaning check, profiles, map and note | Up to 12 km: full sizing, SWMM storm simulation, profiles, map, model and report |
+| Delivery | 3 days | 7 days | 12 days |
+| Revisions | 1 | 2 | 3 |
+
+**Extras:** extra 1 km +$15 · SWMM simulation on Standard +$50 · Report in French or Arabic +$0 (free)
+
+**Questions to ask the buyer (Requirements)**
+```
+1. Please send the site plan (DWG, DXF, PDF or a map link).
+2. Do you have ground levels or a survey? If not, I will use free global elevation data (about 30 m resolution).
+3. Where is the outlet or existing sewer, and what is its depth?
+4. How many people or homes, and is the system separate or combined?
+5. Do you have rainfall data or IDF curves, and which return period should I use?
+6. Which design standard should I follow, and in which language do you want the report?
+```
+
+**FAQ**
+```
+Q: I have no survey. Can you still do it?
+A: Yes, for a preliminary study. Slopes and depths are then indicative, and I state this in the report. Final design needs a survey.
+
+Q: Can you do water supply and sewer together?
+A: Yes. Message me for one combined offer.
+
+Q: Do you help with university assignments?
+A: I don't do graded work for students. I can explain SWMM and the method on an example.
+```
+
+---
+
+River training and wadi works (from $500 on your rate card) have no gig: quote them as a custom offer when a client asks.
