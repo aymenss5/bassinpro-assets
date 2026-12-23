@@ -1,13 +1,13 @@
 # Upwork and Fiverr listings
 
-Copy each block into the matching field. The starting prices come from your 2026 rate card. The higher packages, delivery times (except the 2-day watershed map), revisions and hourly rate are suggestions, so change them if they don't suit you.
+Copy each block into the matching field. The starting prices come from your 2026 rate card. The higher packages, delivery times (except the 2-day watershed map) and revisions are suggestions, so change them if they don't suit you.
 
 ## Before you publish
 
 - **No contact details.** Neither site allows a phone number, email or WhatsApp in listings or images. Don't upload the `BassinPro_Rates` / `BassinPro_Tarifs` cards or `offre_gratuite.jpg`: they show them.
 - **Safe to upload:** `fiverr_g1.jpg` to `fiverr_g4.jpg`, `boudjemaa_flood.jpg` and `BassinPro_QGIS_watershed_video.mp4`.
 - **Software licences.** Your Baba Hassen report says your Civil 3D licence is educational and not for commercial use, so these listings leave Civil 3D out. Add WaterGEMS/WaterCAD, SewerGEMS or InfoWorks ICM only if you have a commercial licence.
-- **Your title.** The texts say you "trained in hydraulic engineering at ENSH". If you have graduated, you can change this to "hydraulic engineer, ENSH graduate".
+- **Your title.** The texts say "final-year hydraulic engineering student at ENSH", as on your Upwork profile. Change this once you graduate.
 
 ---
 
@@ -33,20 +33,19 @@ What I can do for you:
 
 What you receive: the source and model files, clear maps and a technical report that states the data, methods and assumptions.
 
-I trained in hydraulic engineering at ENSH, the national hydraulics school in Algiers. In my portfolio you can see an academic study of a full town: 72.8 km of water pipes and 76.9 km of sewers, sized and checked by simulation.
+I am a final-year hydraulic engineering student at ENSH, the national hydraulics school in Algeria, specializing in hydraulic structures and dams. I have interned in drinking water supply and in water and sanitation, including at SEAAL, the water utility of Algiers. My latest academic study covers a full town: 72.8 km of water pipes and 76.9 km of sewers, sized and checked by simulation.
 
-If your site has no survey data, I can start from free global elevation data, and I will tell you what that precision does and does not allow. My work supports studies and preliminary design. It does not replace the stamp of a locally licensed engineer.
+If your site has no survey data, I can start from free global elevation data, and I will tell you what that precision does and does not allow. My work supports studies and preliminary design. It does not replace the stamp of a licensed engineer.
 
 I work in English, French and Arabic. Send me your location and what you need to decide, and I will reply with a clear scope, price and delivery date.
 ```
 
 **Skills**
 ```
-Hydraulic Engineering, Hydrology, HEC-RAS, HEC-HMS, QGIS, GIS, EPANET, SWMM, Civil Engineering, Water Supply, Stormwater Management, Flood Modeling, Mapping, Spatial Analysis, Technical Report
+Civil Engineering, CAD, Structural Engineering, Hydraulic Engineering, Hydrology, HEC-RAS, HEC-HMS, QGIS, GIS, EPANET, Water Resources Engineering, Stormwater Management, Map Visualization, Spatial Analysis, Technical Report
 ```
-Upwork only accepts skills from its own list. If one doesn't appear, skip it.
 
-**Hourly rate:** $20 (suggestion)
+**Hourly rate:** $15 (already set on your profile)
 
 **Languages:** English, French, Arabic. Choose your real level for each.
 
@@ -102,7 +101,7 @@ A similar example is in my portfolio: [flood hazard map, Oued Boudjemaa].
 
 **Description**
 ```
-I trained in hydraulic engineering at ENSH, the national hydraulics school in Algiers. I make watershed maps, design flood studies, HEC-RAS flood models, and water supply and sewer network models. You receive the source files, clear maps and a report that states the data and assumptions. I work in English, French and Arabic. Send me your location and I will tell you what is possible.
+I am a final-year hydraulic engineering student at ENSH, the national hydraulics school in Algiers. I make watershed maps, design flood studies, HEC-RAS flood models, and water supply and sewer network models. You receive the source files, clear maps and a report that states the data and assumptions. I work in English, French and Arabic. Send me your location and I will tell you what is possible.
 ```
 
 ## Gig 1: Watershed map
@@ -130,7 +129,7 @@ What you get:
 
 I use free global elevation data (about 30 m resolution), or your own survey or DEM if you have one. The global data suits most natural basins. For very small or flat urban sites, please message me first so I can check it is precise enough.
 
-I trained in hydraulic engineering at ENSH, Algiers. I work in English, French and Arabic.
+I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
 
 Please send:
 1. The coordinates of the outlet, or a map with the point marked
@@ -174,7 +173,7 @@ The result depends on the rainfall data. If you have station records or local ID
 
 This work supports studies and preliminary design. It does not include a licensed engineer's stamp.
 
-I trained in hydraulic engineering at ENSH, Algiers. I work in English, French and Arabic.
+I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
 
 Please send:
 1. The outlet coordinates
@@ -219,7 +218,7 @@ The terrain data sets the precision. A survey or LiDAR gives results you can des
 
 This work does not include a licensed engineer's stamp.
 
-I trained in hydraulic engineering at ENSH, Algiers. I work in English, French and Arabic.
+I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
 
 Please send:
 1. The river reach on a map
@@ -268,7 +267,7 @@ See the sample in my images: an academic study of a town with 72.8 km of water p
 
 This work supports preliminary design. It does not include a licensed engineer's stamp.
 
-I trained in hydraulic engineering at ENSH, Algiers. I work in English, French and Arabic.
+I am a final-year hydraulic engineering student at ENSH, Algiers. I work in English, French and Arabic.
 
 Please send:
 1. The site plan (DWG, DXF or PDF)
