@@ -111,7 +111,7 @@ Hydraulic engineering student: water, sewer and flood studies
 ```
 Hydraulic engineering student at ENSH (Algeria, graduating 2027) and founder of BassinPro. I help engineering firms and consultants with water supply networks in EPANET, sewer and storm drainage in SWMM, watershed maps in QGIS, design floods in HEC-HMS and flood modeling in HEC-RAS. I have field internships in water supply and sanitation. You get clean maps, model files and a clear calculation note, in English, French or Arabic.
 ```
-**Languages:** French is set to "Conversational". If yours is better, raise it: many water supply and sewer clients in Africa work in French.
+**Languages:** change French from "Conversational" to "Fluent" (already done on Upwork).
 
 ---
 
