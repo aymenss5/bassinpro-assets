@@ -157,7 +157,7 @@ Fast replies in English, French or Arabic. Message me with your site plan and nu
 | Price | $45 | $110 | $240 |
 | Name | Small network | Full network | Complete AEP study |
 | Description | Up to 1 km: pipe sizing, pressures, velocities, EPANET model and result table | Up to 5 km: demand, sizing, peak and low demand checks, map, model and note | Up to 12 km: tanks, 24-hour simulation, fire flow, map, profiles and full report |
-| Delivery | 3 days | 6 days | 12 days |
+| Delivery | 3 days | 6 days | 14 days |
 | Revisions | 1 | 2 | 3 |
 
 **Extras:** extra 1 km +$15 · Longitudinal profile +$20 · Report in French or Arabic +$0 (free)
@@ -225,7 +225,7 @@ Fast replies in English, French or Arabic. Message me with your site plan and ou
 | Price | $45 | $120 | $260 |
 | Name | Small network | Full network | Complete sewer study |
 | Description | Up to 1 km, sewer or storm: flows, diameters, slopes, velocity check, Excel table | Up to 5 km: flows, sizing, depths, self-cleaning check, profiles, map and note | Up to 12 km: full sizing, SWMM storm simulation, profiles, map, model and report |
-| Delivery | 3 days | 7 days | 12 days |
+| Delivery | 3 days | 7 days | 14 days |
 | Revisions | 1 | 2 | 3 |
 
 **Extras:** extra 1 km +$15 · SWMM simulation on Standard +$50 · Report in French or Arabic +$0 (free)
